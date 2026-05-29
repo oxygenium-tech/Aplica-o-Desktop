@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-electron/
+release/
+.env
+.env.local
+data/leads.json
+*.log
+.DS_Store
+Thumbs.db
+.firebase/
+functions/node_modules/
+functions/lib/
